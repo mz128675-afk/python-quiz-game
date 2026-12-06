@@ -1,0 +1,117 @@
+
+Welcome to the Quiz Game!
+Answer questions, learn from the explanations, beat your best.
+(40 questions across 4 topics — good luck!)
+
+==================================================
+  QUIZ GAME  —  Mirza Zubair
+  Test yourself: Python, Web, SQL & Computer Basics
+==================================================
+  1. Play a quiz
+  2. How to play
+  3. Best scores
+  0. Exit
+--------------------------------------------------
+Your choice (0-3):   Please choose one of: 0, 1, 2, 3.
+Your choice (0-3): 
+  Choose a topic:
+    1. Python (10 questions)
+    2. Web Development (10 questions)
+    3. Databases & SQL (10 questions)
+    4. Computer Basics (10 questions)
+    5. Mixed (40 questions)
+  Topic (1-5):   How many questions [5]: 
+  Question 1 of 5  [Python]
+  What is the difference between a list and a tuple?
+    A. A tuple can be changed, a list cannot
+    B. A list can be changed, a tuple cannot
+    C. A list is ordered, a tuple is not
+    D. There is no difference
+  Your answer (A-D, Q to quit, H for 50:50):   That is not one of the options shown — try again.
+  Your answer (A-D, Q to quit, H for 50:50):   Correct!  (1/1 so far)
+  Why: Lists are mutable (you can change them); tuples are immutable (fixed after creation).
+
+  Question 2 of 5  [Python]
+  Which of these is a correct way to create a list?
+    A. fruits = [apple, banana]
+    B. fruits = ['apple', 'banana']
+    C. fruits = {apple, banana}
+    D. fruits = (apple, banana)
+  Your answer (A-D, Q to quit, H for 50:50):   Correct!  (2/2 so far)
+  Why: Lists use square brackets []. Round brackets make a tuple, curly braces a set or dict.
+
+  Question 3 of 5  [Python]
+  What is the value of x after: x = 5 + 3 * 2 ?
+    A. 11
+    B. 10
+    C. 13
+    D. 16
+  Your answer (A-D, Q to quit, H for 50:50):   50:50! Two wrong options removed:
+    A. 11
+    D. 16
+  Your answer (A-D, Q to quit):   Correct!  (3/3 so far)
+  Why: Multiplication first: 3 * 2 = 6, then 5 + 6 = 11.
+
+  Question 4 of 5  [Python]
+  Which loop runs a fixed number of times in Python?
+    A. loop 5 times:
+    B. while True:
+    C. for i in range(5):
+    D. repeat(5):
+  Your answer (A-D, Q to quit):   Correct!  (4/4 so far)
+  Why: for with range() repeats a known number of times; while repeats until a condition fails.
+
+  Question 5 of 5  [Python]
+  What does input() always return?
+    A. A string
+    B. Whatever type the user typed
+    C. An integer
+    D. A list
+  Your answer (A-D, Q to quit):   Correct!  (5/5 so far)
+  Why: input() always returns a string — use int() to turn it into a number.
+
+  ============================================
+  RESULT: 5 out of 5 correct  (100%)
+  Perfect score — outstanding!
+  Time taken: 00:00  (about 0s per question)
+  ============================================
+
+  --- Answer review ---
+  1. ✓ What is the difference between a list and a tuple?
+     You said: B. A list can be changed, a tuple cannot
+  2. ✓ Which of these is a correct way to create a list?
+     You said: B. fruits = ['apple', 'banana']
+  3. ✓ What is the value of x after: x = 5 + 3 * 2 ?
+     You said: A. 11
+  4. ✓ Which loop runs a fixed number of times in Python?
+     You said: C. for i in range(5):
+  5. ✓ What does input() always return?
+     You said: A. A string
+
+  New best score for Python (5 questions)! Well done!
+
+  Play again (same topic)? (y/N): 
+==================================================
+  QUIZ GAME  —  Mirza Zubair
+  Test yourself: Python, Web, SQL & Computer Basics
+==================================================
+  1. Play a quiz
+  2. How to play
+  3. Best scores
+  0. Exit
+--------------------------------------------------
+Your choice (0-3): 
+  --- Best scores ---
+  Python (5 questions): 5/5 (100.0%) — 2026-12-05
+
+==================================================
+  QUIZ GAME  —  Mirza Zubair
+  Test yourself: Python, Web, SQL & Computer Basics
+==================================================
+  1. Play a quiz
+  2. How to play
+  3. Best scores
+  0. Exit
+--------------------------------------------------
+Your choice (0-3): 
+Goodbye — keep learning, and come back to beat your best score!
